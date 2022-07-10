@@ -2,6 +2,8 @@
 
 Glasscalibur includes a very important safety feature called **CrushGuard** and **LockGuard**.
 
+https://github.com/Valar-Systems/Glasscalibur/raw/main/media/readme/hand-gif.gif
+
 **LockGuard** can detect your locked window and will automatically stop moving if your window is locked.
 
 **CrushGuard** can detect when something gets in the way while closing thus protecting limbs and objects from being crushed.
