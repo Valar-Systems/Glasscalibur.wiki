@@ -2,7 +2,7 @@ To control Glasscalibur with Home Assistant, follow this guide.
 
 Be sure that some kind of text editor is installed. We will use the simple File Editor. 
 
-To install File Editor, go to **Settings **--> **Add-ons** --> **Add on store** (blue button bottom right corner).
+To install File Editor, go to **Settings** --> **Add-ons** --> **Add on store** (blue button bottom right corner).
 
 Search and install "File Editor"
 
@@ -14,3 +14,14 @@ Add the following lines. If "homeassistant" already exists, only add the "packag
 homeassistant:
   packages: !include_dir_named packages
 ```
+
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/browse-filesystem.jpg0
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/new-file.jpg)
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/new-folder.jpg)
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/new-window.jpg)
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/packages-folder.jpg)
