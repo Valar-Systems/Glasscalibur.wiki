@@ -1,0 +1,1 @@
+Properly installing your window opener is critical to long-term success. Please follow these instructions VERY carefully.
