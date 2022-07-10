@@ -1,8 +1,8 @@
 Glasscalibur includes a very important safety feature called **CrushGuard** and **LockGuard**.
 
-**LockGuard **can detect your locked window and will automatically stop moving if it does.
+**LockGuard ** can detect your locked window and will automatically stop moving if it does.
 
-**CrushGuard **can detect when something gets in the way while closing thus protecting limbs and objects from being crushed.
+**CrushGuard ** can detect when something gets in the way while closing thus protecting limbs and objects from being crushed.
 
 Every window needs a different amount of force to open. Some windows might need only 5 lbs. while others need 30 lbs. 
 
