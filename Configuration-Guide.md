@@ -6,9 +6,15 @@ In this section, we will set up the Wi-Fi network as well as calibrate the motor
 
 **Be sure Glasscalibur is powered on.**
 
-Using a Wi-Fi-enabled device such as a smartphone, laptop, or PC, open up your Wi-Fi networks and search for "VALAR-AP-XXXXX"
+Using a Wi-Fi-enabled device such as a smartphone, laptop, or PC, open up your Wi-Fi networks and connect to"VALAR-AP-XXXXXXXX"
 
 ![Wifi Menu](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/wifi-menu.jpg)
+
+Open up your browser and go to 
+```
+http://192.168.4.1
+```
+
 
 # Motor Setup
 
