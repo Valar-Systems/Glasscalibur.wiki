@@ -1,4 +1,4 @@
-Watch this YouTube video to assemble your device
+Watch this [YouTube video](https://youtu.be/xMBHtswR_xk) to assemble your device.
 
-![](https://youtu.be/xMBHtswR_xk)
+
 
