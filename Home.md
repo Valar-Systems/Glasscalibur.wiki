@@ -1,3 +1,4 @@
-Welcome to the Model-H wiki!
+Welcome to the Glasscalibur setup guide. 
 
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/model-h-install-cover.jpg)
+Use the navigation links on the right to navigate to various setup guides.
+
