@@ -24,5 +24,5 @@ http://192.168.0.21:8080/settings
 You should see the following which lets you know that it's 50 percent open.
 
 ```
-{"position":0}
+{"position":50}
 ```
