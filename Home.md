@@ -8,5 +8,5 @@ Use the navigation links on the right to navigate to various setup guides.
 4. [Window Installation](/Valar-Systems/Glasscalibur/wiki/Install-Guide)
 5. [Wifi Setup](/Valar-Systems/Glasscalibur/wiki/Configuration-Guide)
 6. [API](/Valar-Systems/Glasscalibur/wiki/API-Guide)
-7. [Home Assistant](/Valar-Systems/Glasscalibur/wiki/Home-Assistant-Guid
+7. [Home Assistant](/Valar-Systems/Glasscalibur/wiki/Home-Assistant-Guide)
 
