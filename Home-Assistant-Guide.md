@@ -37,6 +37,36 @@ Create a new file
 
 Name it something that reflects the location of the device. **Be sure to add the ".yaml" file extensions!!**
 
-
 ![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/new-window.jpg)
+
+Open the file and paste the following:
+
+```
+cover:
+  - platform: command_line
+    covers:
+        kitchen_window_opener:
+          command_open: curl http://192.168.86.24:8080/position?move_to_percent=100
+          command_close: curl http://192.168.86.24:8080/position?move_to_percent=0
+          command_state: curl http://192.168.86.24:8080/settings
+          value_template: >
+            {% if value_json.percent_position > 50 %}
+            0
+            {% else %}
+            100
+            {% endif %}
+          friendly_name: Kitchen Window
+          unique_id: 06eae6d7-3202-4c54-8a3a-b3f0c5a5fe1b
+```
+
+Update the IP address to your device's address in all three places
+
+Update the "unique_id" to a unique value. To do that, go [here](https://www.guidgenerator.com/online-guid-generator.aspx), click Generate some GUIDs and paste this value into the unique_id field.
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/generate-guid.jpg)
+
+Save the file
+
+
+
 
