@@ -1,6 +1,6 @@
 1. [Home](/Valar-Systems/Glasscalibur/wiki/home)
 2. [3D Printing](/Valar-Systems/Glasscalibur/wiki/3D-Printing-Guide)
-3. [Assembly ](/Valar-Systems/Glasscalibur/wiki/Assembly-Guide
+3. [Assembly ](/Valar-Systems/Glasscalibur/wiki/Assembly-Guide)
 4. [Window Installation](/Valar-Systems/Glasscalibur/wiki/Install-Guide)
 5. [Wifi Setup](/Valar-Systems/Glasscalibur/wiki/WiFi-Setup)
 6. [Motor Setup](/Valar-Systems/Glasscalibur/wiki/motor-Setup)
