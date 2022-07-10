@@ -1,5 +1,3 @@
-# Motor Setup
-
 Glasscalibur includes a very important safety feature called **CrushGuard** and **LockGuard**.
 
 ![Crushguard](https://github.com/Valar-Systems/Glasscalibur/raw/main/media/readme/hand-gif.gif)
