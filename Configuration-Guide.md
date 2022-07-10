@@ -21,7 +21,7 @@ Click on the "API" tab at the top of the screen.
 
 Enter your WiFi name and password and click save.
 
-![WiFi Tab](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/wifi-menu.jpg)
+![WiFi Tab](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/wifi-tab.jpg)
 
 # Motor Setup
 
