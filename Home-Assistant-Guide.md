@@ -31,10 +31,11 @@ Navigate to the packages folder
 
 ![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/packages-folder-nav.jpg)
 
-Create a new file and name it something that reflects the location of the device. **Be sure to add the ".yaml" file extensions!!**
+Create a new file 
 
 ![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/new-file.jpg)
 
+Name it something that reflects the location of the device. **Be sure to add the ".yaml" file extensions!!**
 
 
 ![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/new-window.jpg)
