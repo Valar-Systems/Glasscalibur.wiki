@@ -19,3 +19,9 @@ These features require an initial calibration. Glasscalibur will open and close 
 Be sure your device is attached to your window and powered on.
 
 ### **WARNING: Be sure your window remains UNLOCKED during the entire duration of this operation.**
+
+Open your browser, enter the IP address of the device, and open the **Settings** tab.
+
+Press the **Auto Tune** button and wait 5 minutes or so until the device stops moving. 
+
+It is now configured.
