@@ -23,7 +23,15 @@ Create a new folder by clicking **New Folder**
 
 ![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/new-folder.jpg)
 
+Name your folder "packages"
 
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/packages-folder.jpg)
+
+Navigate to the packages folder
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/packages-folder-nav.jpg)
+
+Create a new file and name it something that reflects the location of the device. **Be sure to add the ".yaml" file extensions!!**
 
 ![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/new-file.jpg)
 
@@ -31,4 +39,3 @@ Create a new folder by clicking **New Folder**
 
 ![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/new-window.jpg)
 
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/packages-folder.jpg)
