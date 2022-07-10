@@ -46,8 +46,8 @@ cover:
   - platform: command_line
     covers:
         kitchen_window_opener:
-          command_open: curl http://192.168.86.24:8080/position?move_to_percent=100
-          command_close: curl http://192.168.86.24:8080/position?move_to_percent=0
+          command_open: curl http://192.168.86.24:8080/position?percent=100
+          command_close: curl http://192.168.86.24:8080/position?percent=0
           command_state: curl http://192.168.86.24:8080/settings
           value_template: >
             {% if value_json.percent_position > 50 %}
@@ -59,13 +59,17 @@ cover:
           unique_id: 06eae6d7-3202-4c54-8a3a-b3f0c5a5fe1b
 ```
 
-Update the IP address to your device's address in all three places
+Update the **IP address** to your device's address in all three places
 
-Update the "unique_id" to a unique value. To do that, go [here](https://www.guidgenerator.com/online-guid-generator.aspx), click Generate some GUIDs and paste this value into the unique_id field.
+Update the **friendly_name **to something you will recognize when using Home Assistant.
+
+Update the **unique_id** to a unique value. To do that, go [here](https://www.guidgenerator.com/online-guid-generator.aspx), click Generate some GUIDs and paste this value into the unique_id field.
 
 ![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/generate-guid.jpg)
 
-Save the file
+Save the file.
+
+For additional devices, create a new .yaml file in the packages folder and follow the same steps above.
 
 
 
