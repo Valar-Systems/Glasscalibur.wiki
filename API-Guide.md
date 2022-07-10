@@ -8,8 +8,9 @@ _Technical Details: During the initial setup, Glasscalibur uses its two hall eff
 
 Open a new browser window and copy the "Move to Position" endpoint into your browser. Change the percent value to percent=50 like this:
 
+Note: Be sure to use the device's IP address. And do not leave the port 8080 off.
 ```
-http://192.168.0.21:8080/position?percent=0
+http://192.168.0.21:8080/position?percent=50
 ```
 
 Your device should move halfway to the middle. 
