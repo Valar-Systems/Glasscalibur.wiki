@@ -23,6 +23,18 @@ Enter your WiFi name and password and click save.
 
 ![WiFi Tab](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/wifi-tab.jpg)
 
+Glasscalibur will now disconnect from your device and connect to your networ.
+
+Connect back to your WiFi network.
+
+We now need to find the **IP address** of Glasscalibur. There are many ways to do this, here are a few:
+    1. Log in to your router and look for a device called "Glasscalibur". Open it up and find the IP address.
+    2. Download [Angry IP](https://angryip.org/) and scan for the Hostname "Glasscalibur.lan" and copy the IP address.
+    3. Using your iPhone on the same network, download the app [Network Analyzer](https://apps.apple.com/us/app/network-analyzer/id562315041). Scan your network for "Glasscalibur.lan" and copy the IP address.
+
+Once you have the IP address, enter it into your browser. You can now access the device locally.
+
+
 # Motor Setup
 
 Glasscalibur includes a very important safety feature called **CrushGuard** and **LockGuard**.
