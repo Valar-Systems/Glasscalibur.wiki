@@ -15,12 +15,19 @@ homeassistant:
   packages: !include_dir_named packages
 ```
 
+Next click on **Browse Filesystem**
 
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/browse-filesystem.jpg0
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/browse-filesystem.jpg)
+
+Create a new folder by clicking **New Folder**
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/new-folder.jpg)
+
+
 
 ![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/new-file.jpg)
 
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/new-folder.jpg)
+
 
 ![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/new-window.jpg)
 
