@@ -8,9 +8,9 @@ PETG
 ### Recommended
 All parts have been placed on two separate platters for you to easily print.
 
-[Model-H-1.3mf](https://github.com/Valar-Systems/Glasscalibur/blob/main/hardware/Plastics/open-left/platters/Model-H-1.3mf)
-[Model-H-2-400mm.3mf](https://github.com/Valar-Systems/Glasscalibur/blob/main/hardware/Plastics/open-left/platters/Model-H-2-400mm.3mf)
-[Model-H-2-500mm.3mf](https://github.com/Valar-Systems/Glasscalibur/blob/main/hardware/Plastics/open-left/platters/Model-H-2-500mm.3mf)
+1. [Model-H-1.3mf](https://github.com/Valar-Systems/Glasscalibur/blob/main/hardware/Plastics/open-left/platters/Model-H-1.3mf)
+2. [Model-H-2-400mm.3mf](https://github.com/Valar-Systems/Glasscalibur/blob/main/hardware/Plastics/open-left/platters/Model-H-2-400mm.3mf)
+3. [Model-H-2-500mm.3mf](https://github.com/Valar-Systems/Glasscalibur/blob/main/hardware/Plastics/open-left/platters/Model-H-2-500mm.3mf)
 
 Using [PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/), open and print the [platter files](https://github.com/Valar-Systems/Glasscalibur/tree/main/hardware/Plastics/open-left/platters). 
 
