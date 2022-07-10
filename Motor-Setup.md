@@ -1,3 +1,5 @@
+# Introduction
+
 Glasscalibur includes a very important safety feature called **CrushGuard** and **LockGuard**.
 
 ![Crushguard](https://github.com/Valar-Systems/Glasscalibur/raw/main/media/readme/hand-gif.gif)
@@ -11,3 +13,9 @@ Every window needs a different amount of force to move. Some windows might only 
 Glasscalibur will automatically figure out how much force your window needs to move and then set CrushGuard to stop based on that force.
 
 These features require an initial calibration. Glasscalibur will open and close your window 5 times to learn how much force your window needs to operate.
+
+# Setup
+
+Be sure your device is attached to your window and powered on.
+
+### **WARNING: Be sure your window remains UNLOCKED during the entire duration of this operation.**
