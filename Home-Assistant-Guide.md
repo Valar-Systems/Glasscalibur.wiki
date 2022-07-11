@@ -77,6 +77,20 @@ After changing your configuration you always need to restart the device.
 
 Go to **Developer Tools** --> **YAML** --> **RESTART**
 
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/generate-guid.jpg)
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/add-card.jpg)
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/card-info.jpg)
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/edit-ui.jpg)
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/entity-update.jpg)
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/select-entities.jpg)
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/state-entities.jpg)
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/states.jpg)
+
+
 
 
