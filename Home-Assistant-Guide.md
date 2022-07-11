@@ -71,6 +71,12 @@ Save the file.
 
 For additional devices, create a new .yaml file in the packages folder and follow the same steps above.
 
+### Restart
 
+After changing your configuration you always need to restart the device.
+
+Go to **Developer Tools** --> **YAML** --> **RESTART**
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/generate-guid.jpg)
 
 
