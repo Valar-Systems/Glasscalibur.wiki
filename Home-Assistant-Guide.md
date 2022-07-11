@@ -77,19 +77,48 @@ After changing your configuration you always need to restart the device.
 
 Go to **Developer Tools** --> **YAML** --> **RESTART**
 
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/add-card.jpg)
+Let's make sure we can see our newly added device
 
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/card-info.jpg)
+Go to **Developer Tools** --> **STATES** --> find your new device. It should begin with **cover.**
 
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/edit-ui.jpg)
+Click on the **circled i**
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/states.jpg)
+
+Click the gear icon to open device settings
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/state-settings.jpg)
+
+Update the settings to the following image:
+
+Create a name for the device
+
+Set **Show as** to "Awning". Do this so the icons show up as horizontal and not vertical to open/close.
 
 ![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/entity-update.jpg)
 
+You can now add this device to your UI. 
+
+Go to Overview --> Click the kebab icon --> Edit Dashboard
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/edit-ui.jpg)
+
+Click **ADD CARD**
+
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/add-card.jpg)
+
+Click on **Entity**
+
 ![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/select-entities.jpg)
 
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/state-entities.jpg)
+Find the device and update the following fields.
 
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/states.jpg)
+![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/card-info.jpg)
+
+Your device is now added to your home screen!
+
+Be sure to check out the Google Nest Thermostat integration to automate your windows and HVAC together.
+
 
 
 
