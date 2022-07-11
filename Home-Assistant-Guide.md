@@ -49,12 +49,7 @@ cover:
           command_open: curl http://192.168.86.24:8080/position?percent=100
           command_close: curl http://192.168.86.24:8080/position?percent=0
           command_state: curl http://192.168.86.24:8080/settings
-          value_template: >
-            {% if value_json.percent_position > 50 %}
-            0
-            {% else %}
-            100
-            {% endif %}
+          value_template: '{{value_json.position}}'
           friendly_name: Kitchen Window
           unique_id: 06eae6d7-3202-4c54-8a3a-b3f0c5a5fe1b
 ```
