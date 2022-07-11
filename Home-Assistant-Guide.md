@@ -93,7 +93,7 @@ Update the settings to the following image:
 
 Create a name for the device
 
-Set **Show as** to "Awning". Do this so the icons show up as horizontal and not vertical to open/close.
+Set **Show as** to "Window"
 
 ![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/entity-update.jpg)
 
