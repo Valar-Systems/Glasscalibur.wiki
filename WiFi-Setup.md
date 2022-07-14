@@ -15,7 +15,7 @@ Open up your browser and go to
 http://192.168.4.1
 ```
 
-Click on the "API" tab at the top of the screen.
+Click on the "WiFi" tab at the top of the screen.
 
 **NOTE: Only 2.4 GHz networks will work. Do not connect to a 5 GHz network. If your router supports both, it will automatically connect to the 2.4 GHz network.**
 
