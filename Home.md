@@ -1,13 +1,29 @@
-Welcome to the Glasscalibur setup guide. 
+Welcome to the **Glasscalibur** wiki.
 
-Use the navigation links on the right to navigate to various setup guides.
+Glasscalibur is a smart opener for horizontal‑sliding windows, built on an
+**ESP32‑C6** running [ESPHome](https://esphome.io) and a **TMC2209** stepper
+driver. Control it from any web browser (no app, no cloud), pair it natively
+with Home Assistant, or automate it with built‑in schedules.
 
-1. [Home](/Valar-Systems/Glasscalibur/wiki/home)
-2. [3D Printing](/Valar-Systems/Glasscalibur/wiki/3D-Printing-Guide)
-3. [Assembly ](/Valar-Systems/Glasscalibur/wiki/Assembly-Guide)
-4. [Window Installation](/Valar-Systems/Glasscalibur/wiki/Installation-Guide)
-5. [Wifi Setup](/Valar-Systems/Glasscalibur/wiki/WiFi-Setup)
-6. [Motor Setup](/Valar-Systems/Glasscalibur/wiki/motor-Setup)
-7. [API](/Valar-Systems/Glasscalibur/wiki/API-Guide)
-8. [Home Assistant](/Valar-Systems/Glasscalibur/wiki/Home-Assistant-Guide)
+Use the links below — or the sidebar on the right — to find what you need.
 
+### Build & install
+1. [3D Printing](/Valar-Systems/Glasscalibur/wiki/3D-Printing-Guide) — print the plastics
+2. [Assembly](/Valar-Systems/Glasscalibur/wiki/Assembly-Guide) — put the device together
+3. [Window Installation](/Valar-Systems/Glasscalibur/wiki/Installation-Guide) — mount it on your window
+
+### Set up & control
+4. [Wi‑Fi Setup](/Valar-Systems/Glasscalibur/wiki/WiFi-Setup) — get it on your network
+5. [Web UI](/Valar-Systems/Glasscalibur/wiki/Web-UI-Guide) — the browser control panel
+6. [Motor & Stall Tuning](/Valar-Systems/Glasscalibur/wiki/Motor-Setup) — speed, current, obstruction detection
+7. [Scheduling](/Valar-Systems/Glasscalibur/wiki/Scheduling-Guide) — fixed times or sunrise/sunset
+8. [Security & Tamper](/Valar-Systems/Glasscalibur/wiki/Security-and-Tamper) — the anti‑tamper alarm
+
+### Integrate & maintain
+9. [API](/Valar-Systems/Glasscalibur/wiki/API-Guide) — HTTP/REST control
+10. [Home Assistant](/Valar-Systems/Glasscalibur/wiki/Home-Assistant-Guide) — native ESPHome integration
+11. [Firmware Updates](/Valar-Systems/Glasscalibur/wiki/Firmware-Updates) — over‑the‑air & manual
+
+> Throughout these guides, `glasscalibur-XXXXXX` is your device's unique name —
+> `XXXXXX` is the last three bytes of its MAC address, printed on the USB serial
+> log at boot and used as both the Wi‑Fi hotspot name and the `.local` hostname.

@@ -1,50 +1,74 @@
-# Overview
+# Wi‑Fi Setup
 
-In this section, we will set up the Wi-Fi network as well as calibrate the motor.
+Glasscalibur runs [ESPHome](https://esphome.io) and ships **without** any
+Wi‑Fi credentials baked in, so each device is provisioned to your own network
+the first time it powers up. Nothing is stored in the cloud.
 
-# Wi-Fi Setup
+> **Your device's name:** every unit has a unique name, `glasscalibur-XXXXXX`,
+> where `XXXXXX` is the last three bytes of its MAC address. It's printed on the
+> USB serial log at boot and is used as **both** the setup hotspot name **and**
+> the `.local` hostname. Wherever you see `XXXXXX` below, use your device's
+> value.
 
-**Be sure Glasscalibur is powered on.**
+> **2.4 GHz only.** Connect Glasscalibur to a **2.4 GHz** network, not 5 GHz. If
+> your router broadcasts both under one name, it will pick 2.4 GHz automatically.
 
-Using a Wi-Fi-enabled device such as a smartphone, laptop, or PC, open up your Wi-Fi networks and connect to"VALAR-AP-XXXXXXXX"
+## Step 1 — Power on
 
-![Wifi Menu](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/wifi-menu.jpg)
+Plug in a **12 V, 3 A+** supply (2.1 mm × 5.5 mm barrel plug). The device needs
+12 V power to run — there's no battery.
 
-Open up your browser and go to 
+## Step 2 — Join the device to your network
+
+Use **either** method:
+
+### Option A — captive‑portal hotspot (no computer needed)
+
+1. On a phone or laptop, open your Wi‑Fi network list and connect to
+   **`glasscalibur-XXXXXX`** (it has no password).
+2. A **captive portal** should pop up automatically. If it doesn't, open a
+   browser and go to `http://192.168.4.1`.
+3. Choose your home 2.4 GHz network, enter its password, and save.
+4. The device reboots and joins your network; the `glasscalibur-XXXXXX` hotspot
+   disappears. Reconnect your phone/laptop to your normal Wi‑Fi.
+
+### Option B — Improv over USB (web.esphome.io)
+
+1. Connect the device to a computer with a USB‑C cable.
+2. Open **[web.esphome.io](https://web.esphome.io)** in Chrome or Edge, click
+   **Connect**, and choose the serial port.
+3. Use **Configure Wi‑Fi** to send your network name and password directly over
+   USB. No hotspot needed.
+
+Credentials are saved to flash and survive reboots and firmware updates.
+
+## Step 3 — Open the control panel
+
+Once it's on your network, open the web UI in any browser on the same network:
+
 ```
-http://192.168.4.1
+http://glasscalibur-XXXXXX.local
 ```
 
-Click on the "WiFi" tab at the top of the screen.
+If `.local` (mDNS) doesn't resolve on your device/OS, find the unit's IP address
+instead — for example:
 
-**NOTE: Only 2.4 GHz networks will work. Do not connect to a 5 GHz network. If your router supports both, it will automatically connect to the 2.4 GHz network.**
+- Log in to your router and look for a device named **`glasscalibur-XXXXXX`** in
+  the DHCP/clients list.
+- Scan the network with [Angry IP Scanner](https://angryip.org/) or the iOS app
+  [Network Analyzer](https://apps.apple.com/us/app/network-analyzer/id562315041).
 
-Enter your WiFi name and password and click save.
+Then browse to `http://<that-ip-address>`.
 
-![WiFi Tab](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/wifi-tab.jpg)
+See the [Web UI Guide](/Valar-Systems/Glasscalibur/wiki/Web-UI-Guide) for a tour
+of the control panel.
 
-Glasscalibur will now disconnect from your device and connect to your network.
+## Resetting Wi‑Fi
 
-Connect back to your WiFi network.
+To move the device to a different network (or clear a bad password), **press and
+hold the Wi‑Fi Reset button for 3–10 seconds**. The device erases its saved
+credentials and reboots into setup mode, broadcasting the
+`glasscalibur-XXXXXX` hotspot again so you can repeat Step 2.
 
-We now need to find the **IP address** of Glasscalibur. There are many ways to do this, here are a few:
-1. Log in to your router and look for a device called "Glasscalibur". Open it up and find the IP address.
-1. Download [Angry IP](https://angryip.org/) and scan for the Hostname "Glasscalibur.lan" and copy the IP address.
-1. Using your iPhone on the same network, download the app [Network Analyzer](https://apps.apple.com/us/app/network-analyzer/id562315041). Scan your network for "Glasscalibur.lan" and copy the IP address.
-
-Once you have the IP address, enter it into your browser. You can now access the device locally.
-
-
-# Motor Setup
-
-Glasscalibur includes a very important safety feature called **CrushGuard** and **LockGuard**.
-
-**LockGuard** can detect your locked window and will automatically stop moving if your window is locked.
-
-**CrushGuard** can detect when something gets in the way while closing thus protecting limbs and objects from being crushed.
-
-Every window needs a different amount of force to move. Some windows might only need 5 lbs. while others need 30 lbs. 
-
-Glasscalibur will automatically figure out how much force your window needs to move and then set CrushGuard to stop based on that force.
-
-These features require an initial calibration. Glasscalibur will open and close your window 5 times to learn how much force your window needs to operate.
+A long hold is required on purpose, so an accidental tap can't knock the device
+offline.

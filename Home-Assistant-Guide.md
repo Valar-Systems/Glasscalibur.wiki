@@ -1,122 +1,68 @@
-To control Glasscalibur with Home Assistant, follow this guide.
+# Home Assistant Guide
 
-Be sure that some kind of text editor is installed. We will use the simple File Editor. 
+Glasscalibur runs ESPHome, so Home Assistant talks to it over the **native
+ESPHome API** — no `configuration.yaml` edits, no `command_line` covers, no
+`curl`. The device shows up as a real **cover** entity, plus entities for every
+setting and sensor.
 
-To install File Editor, go to **Settings** --> **Add-ons** --> **Add on store** (blue button bottom right corner).
+## Step 1 — get the device on your network
 
-Search and install "File Editor"
+Complete [Wi‑Fi Setup](/Valar-Systems/Glasscalibur/wiki/WiFi-Setup) first so the
+device is on the same network as Home Assistant.
 
-In the left panel, click File Editor and navigate to the configuration.yaml file.
+## Step 2 — add the integration
 
-Add the following lines. If "homeassistant" already exists, only add the "packages" line.
+In most cases Home Assistant **auto‑discovers** the device:
 
-```
-homeassistant:
-  packages: !include_dir_named packages
-```
+1. Go to **Settings → Devices & Services**.
+2. Look for a discovered **ESPHome** device named **`glasscalibur-XXXXXX`** and
+   click **Configure / Add**.
 
-Next click on **Browse Filesystem**
+If it isn't auto‑discovered, add it manually:
 
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/browse-filesystem.jpg)
+1. **Settings → Devices & Services → Add Integration**.
+2. Choose **ESPHome**.
+3. Enter the host `glasscalibur-XXXXXX.local` (or the device's IP address) and
+   port **6053**.
 
-Create a new folder by clicking **New Folder**
+### "Communication not encrypted" warning
 
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/new-folder.jpg)
+By default this firmware runs the API **without** an encryption key, so Home
+Assistant may warn that communication isn't encrypted. **The device works
+normally** despite the warning. To remove it, add an encryption key to the
+firmware and re‑flash — see the
+[firmware README](https://github.com/Valar-Systems/Glasscalibur/blob/main/firmware/esphome/README.md)
+and the `api:` section of the config. Home Assistant will then prompt you for
+that key when you add the device.
 
-Name your folder "packages"
+## Step 3 — use it
 
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/packages-folder.jpg)
+Once added you get one device with many entities, including:
 
-Navigate to the packages folder
+- **`cover.glasscalibur`** — open / close / stop / set position (0–100 %).
+- Number entities for **speed, acceleration, current (irun)**, StallGuard, and
+  the schedule.
+- Switches for **Schedule Enabled**, **Sun Schedule**, **Tamper Detection**,
+  **StallGuard Enabled**, etc.
+- Sensors for **State, Motor Temperature, Wi‑Fi signal, position**, and the
+  lifetime trip counters.
 
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/packages-folder-nav.jpg)
+### Add the cover to your dashboard
 
-Create a new file 
+1. Open a dashboard and click **Edit Dashboard → Add Card**.
+2. Choose an **Entity** (or **Entities**) card and pick **`cover.glasscalibur`**.
+3. (Optional) In the entity settings, set **Show as → Window** for a window icon.
 
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/new-file.jpg)
+## Step 4 — automate
 
-Name it something that reflects the location of the device. **Be sure to add the ".yaml" file extensions!!**
+Because it's a native cover entity, you can use it in any Home Assistant
+automation, script, or scene — for example:
 
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/new-window.jpg)
+- Close the window when an air‑quality sensor reports bad outdoor air.
+- Open at sunrise (or use the device's own
+  [sun schedule](/Valar-Systems/Glasscalibur/wiki/Scheduling-Guide)).
+- Close when a weather integration forecasts rain.
+- Coordinate with your thermostat to cool a room with outside air.
 
-Open the file and paste the following:
-
-```
-cover:
-  - platform: command_line
-    covers:
-        kitchen_window_opener:
-          command_open: curl http://192.168.86.24:8080/position?percent=100
-          command_close: curl http://192.168.86.24:8080/position?percent=0
-          command_state: curl http://192.168.86.24:8080/settings
-          value_template: '{{value_json.position}}'
-          friendly_name: Kitchen Window
-          unique_id: 06eae6d7-3202-4c54-8a3a-b3f0c5a5fe1b
-```
-
-Update the **IP address** to your device's address in all three places
-
-Update the **friendly_name **to something you will recognize when using Home Assistant.
-
-Update the **unique_id** to a unique value. To do that, go [here](https://www.guidgenerator.com/online-guid-generator.aspx), click Generate some GUIDs and paste this value into the unique_id field.
-
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/generate-guid.jpg)
-
-Save the file.
-
-For additional devices, create a new .yaml file in the packages folder and follow the same steps above.
-
-### Restart
-
-After changing your configuration you always need to restart the device.
-
-Go to **Developer Tools** --> **YAML** --> **RESTART**
-
-Let's make sure we can see our newly added device
-
-Go to **Developer Tools** --> **STATES** --> find your new device. It should begin with **cover.**
-
-Click on the **circled i**
-
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/states.jpg)
-
-Click the gear icon to open device settings
-
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/state-settings.jpg)
-
-Update the settings to the following image:
-
-Create a name for the device
-
-Set **Show as** to **Window**
-
-**NOTE:** The screenshot is not accurate. Set as **Window**
-
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/entity-update.jpg)
-
-You can now add this device to your UI. 
-
-Go to Overview --> Click the kebab icon --> Edit Dashboard
-
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/edit-ui.jpg)
-
-Click **ADD CARD**
-
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/add-card.jpg)
-
-Click on **Entity**
-
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/select-entities.jpg)
-
-Find the device and update the following fields.
-
-![](https://github.com/Valar-Systems/Glasscalibur/blob/main/media/docs/card-info.jpg)
-
-Your device is now added to your home screen!
-
-Be sure to check out the Google Nest Thermostat integration to automate your windows and HVAC together.
-
-
-
-
-
+You can build these in the Automations UI or in Node‑RED via the Home Assistant
+nodes.
