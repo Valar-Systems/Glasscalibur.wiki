@@ -56,6 +56,9 @@ manually during the day.
 - Both modes are gated by **Schedule Enabled** — turn that off to pause all
   scheduling without losing your settings.
 - All schedule settings survive reboots and firmware updates.
+- If the motor is too warm when a scheduled open or close is due, the move
+  waits: it runs once the motor has cooled below 50 °C, if that happens within
+  30 minutes (see [Motor & Stall Tuning](/Valar-Systems/Glasscalibur/wiki/Motor-Setup)).
 - Want richer logic (weather, air quality, presence)? Pair the device with
   [Home Assistant](/Valar-Systems/Glasscalibur/wiki/Home-Assistant-Guide) or
   drive it from the [API](/Valar-Systems/Glasscalibur/wiki/API-Guide).
