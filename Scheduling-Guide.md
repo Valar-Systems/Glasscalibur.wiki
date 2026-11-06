@@ -59,6 +59,8 @@ manually during the day.
 - If the motor is too warm when a scheduled open or close is due, the move
   waits: it runs once the motor has cooled below 50 °C, if that happens within
   30 minutes (see [Motor & Stall Tuning](/Valar-Systems/Glasscalibur/wiki/Motor-Setup)).
+  Any open, close or position command sent meanwhile (even one that is
+  refused), or STOP, cancels it.
 - Want richer logic (weather, air quality, presence)? Pair the device with
   [Home Assistant](/Valar-Systems/Glasscalibur/wiki/Home-Assistant-Guide) or
   drive it from the [API](/Valar-Systems/Glasscalibur/wiki/API-Guide).
