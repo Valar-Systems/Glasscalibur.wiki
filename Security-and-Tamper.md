@@ -4,8 +4,6 @@ Glasscalibur has an on‑board accelerometer that can act as an **anti‑tamper
 alarm** — useful if you want to know when a mounted unit has been moved, tilted,
 or pried off the window.
 
-![tamper](https://github.com/Valar-Systems/Glasscalibur/raw/main/media/readme/hand-gif.gif)
-
 ## How it works
 
 When armed, the device learns its resting orientation (a "baseline"). While the
@@ -19,9 +17,12 @@ it:
 
 The check only runs while idle, so normal motor motion can't trip it.
 
+To open the window by hand, lift the unit off its mounts. With Tamper Detection
+on, that sounds the alarm.
+
 ## Arming it
 
-In the **Security / Tamper** group of the web UI:
+In the **Tamper** group of the web UI:
 
 1. Mount the device in its final position and let it sit still.
 2. Turn on **Tamper Detection**. This **automatically captures the current
@@ -42,7 +43,7 @@ default is **0.30 g** (≈ a 17° tilt or a moderate bump).
 
 Any of these silences the buzzer and clears the TAMPERED state:
 
-- **Button 1** on the device — a single click.
+- **Button 1** on the device — a single click (not while **Child Lock** is on).
 - **Clear Tamper Alert** button in the web UI.
 - **Set Tamper Baseline** button (also re‑captures the baseline).
 

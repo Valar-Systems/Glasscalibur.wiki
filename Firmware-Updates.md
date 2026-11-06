@@ -12,9 +12,12 @@ computer at all.
 
 The device downloads the
 [latest release](https://github.com/Valar-Systems/Glasscalibur/releases/latest)
-straight from GitHub, flashes itself, and reboots. It needs an internet
-connection. If no release is available, it just logs an error and keeps running
-the current firmware — it won't brick itself.
+straight from GitHub, installs it, and restarts. It needs an internet
+connection. Without internet or a release, it logs an error and keeps the
+running firmware.
+
+The motor stops when an update begins, however it was started; the position is
+saved at the restart.
 
 ## Manual — ESPHome CLI / dashboard
 
@@ -22,22 +25,28 @@ If you build from source (e.g. you changed settings in the YAML), push a new
 build with ESPHome over the network:
 
 ```bash
-esphome run firmware/esphome/Glasscalibur-esphome.yml
+esphome run firmware/glasscalibur.yaml
 ```
 
 Pick the device's network/OTA target when prompted. You can also use the ESPHome
 dashboard's **Install → Wirelessly** option.
+
+The unit's own web page can also take a `Glasscalibur.ota.bin` upload.
 
 ## First flash (blank board)
 
 A brand‑new chip has no firmware yet, so the **first** flash must be over **USB**
 — there's nothing there to receive an OTA. Two options:
 
-- **ESPHome CLI:** `esphome run firmware/esphome/Glasscalibur-esphome.yml` and
-  choose the serial/USB port.
+- **ESPHome CLI:** `esphome run firmware/glasscalibur.yaml` and choose the
+  serial/USB port.
 - **Browser:** open [web.esphome.io](https://web.esphome.io), connect over USB,
-  and install. (A pre‑built `*.factory.bin` can be flashed this way without
-  compiling, if one is attached to a release.)
+  and install `Glasscalibur.factory.bin` from a
+  [release](https://github.com/Valar-Systems/Glasscalibur/releases) — no
+  compiling needed.
+
+USB powers the board for flashing but can't run the motor; the motor needs the
+supplied 24 V DC adapter.
 
 After the first USB flash, all future updates can be done over the air.
 
@@ -47,4 +56,4 @@ The build/release process (bumping the version, compiling the OTA image, naming
 the release assets so the **Update Firmware (GitHub)** button finds them, and
 publishing the GitHub release) is documented in the firmware README:
 
-➡️ [`firmware/esphome/README.md`](https://github.com/Valar-Systems/Glasscalibur/blob/main/firmware/esphome/README.md)
+➡️ [`firmware/README.md`](https://github.com/Valar-Systems/Glasscalibur/blob/main/firmware/README.md)

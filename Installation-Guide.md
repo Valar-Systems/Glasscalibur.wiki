@@ -5,37 +5,43 @@ follow these steps carefully.
 
 ## Before you start — will it fit?
 
-Check your window against these limits first:
+Check your window first:
 
-- **Sill height:** no more than **2 in** from the top of the window frame to the
-  sill. If it's more, raise the whole device on a 1×4 / 2×4.
-- **Exposed sash:** you need **14 mm** of the lower sash exposed to attach the
-  window mount.
-- **Window width:** the device is just under **22 in** end to end, so the window
-  must be at least **44 in** wide (aim for **46 in** to be safe).
-- **Window weight:** tested up to **40 lb**. Heavy windows should be lubricated
-  with dry silicone spray on the track first.
+- **Fit:** **21.1–37.6 in (535–956 mm)** between the jamb and sash mount faces
+  with the window closed, using one to three extension tubes.
+
+## In the kit
+
+The unit; two mounts with VHB pads and optional screws; three 140.5 mm extension
+tubes; three 30 mm connector rods; final rods A (150 mm) and B (180 mm); two M10
+jam nuts; the egress nut; the 24 V adapter.
 
 ## Mounting
 
 Installation takes only a few minutes of work, followed by a 24‑hour cure.
 
-![mounting](https://github.com/Valar-Systems/Glasscalibur/raw/main/media/readme/mount-gif.gif)
+![Glasscalibur mounted along the bottom of a horizontal sliding window, close up](https://github.com/Valar-Systems/Glasscalibur/raw/main/docs/images/installed-closeup.jpg)
 
-1. **Attach the window mount** to the lower sash.
-2. **Attach the sill mount** to the window sill.
+1. **Attach one mount** to the window sash.
+2. **Attach the other mount** to the window jamb.
 3. **Wait 24 hours** for the adhesive to build strength before using the opener.
 
-Both mounts use adhesive. If you ever need extra holding power you can add a
-screw into the sill, but in testing the adhesive alone has been sufficient.
+Both mounts use VHB pads. Each takes an optional screw if you want extra holding
+power.
+
+![Glasscalibur mounted on a horizontal sliding window, seen from inside the room](https://github.com/Valar-Systems/Glasscalibur/raw/main/docs/images/installed-window.jpg)
 
 ## After mounting
 
-- Power the device with a **12 V, 3 A+** supply (2.1 mm × 5.5 mm barrel plug).
+- Power the device with the supplied **24 V DC adapter** only. USB powers the
+  board for flashing but can't run the motor.
 - Follow [Wi‑Fi Setup](/Valar-Systems/Glasscalibur/wiki/WiFi-Setup) to get it on
   your network.
-- Then dial in motion and safety settings in
-  [Motor & Stall Tuning](/Valar-Systems/Glasscalibur/wiki/Motor-Setup).
+- Run **Auto‑Calibrate** once (see
+  [Motor & Stall Tuning](/Valar-Systems/Glasscalibur/wiki/Motor-Setup)). Until a
+  calibration succeeds, the speed is locked to Fast.
+- If calibration hasn't already taught the open stroke (**Open stroke** still
+  unknown), close fully, then open once.
 
-> **Emergency removal:** the entire device lifts straight off the mounts in a
-> couple of seconds — no tools — if you ever need to remove it in a hurry.
+> **Opening the window by hand:** lift the unit off its mounts (no tools needed).
+> With **Tamper Detection** on, lifting it off sounds the tamper alarm.

@@ -15,8 +15,8 @@ the first time it powers up. Nothing is stored in the cloud.
 
 ## Step 1 — Power on
 
-Plug in a **12 V, 3 A+** supply (2.1 mm × 5.5 mm barrel plug). The device needs
-12 V power to run — there's no battery.
+Plug in the supplied **24 V DC adapter**, and use only that adapter. USB powers
+the board for flashing but can't run the motor, and there's no battery.
 
 ## Step 2 — Join the device to your network
 
@@ -65,10 +65,11 @@ of the control panel.
 
 ## Resetting Wi‑Fi
 
-To move the device to a different network (or clear a bad password), **press and
-hold the Wi‑Fi Reset button for 3–10 seconds**. The device erases its saved
-credentials and reboots into setup mode, broadcasting the
+To move the device to a different network, **press and hold the Wi‑Fi /
+Calibrate button for 3–10 seconds**. The device erases its saved Wi‑Fi and
+reboots into setup mode, broadcasting the
 `glasscalibur-XXXXXX` hotspot again so you can repeat Step 2.
 
 A long hold is required on purpose, so an accidental tap can't knock the device
-offline.
+offline. Seven quick presses on the same button start **Auto‑Calibrate** instead,
+so hold it rather than tapping.

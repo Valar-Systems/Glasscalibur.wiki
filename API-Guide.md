@@ -18,8 +18,14 @@ http://glasscalibur-XXXXXX.local
 
 (or its IP address — see [Wi‑Fi Setup](/Valar-Systems/Glasscalibur/wiki/WiFi-Setup)).
 
-The cover's entity id is **`glasscalibur`**, so its endpoint base is
-`/cover/glasscalibur`.
+Each entity is addressed by its **name**, as shown in the web UI. The cover is
+named **Glasscalibur**, so its endpoint base is `/cover/Glasscalibur`. Names are
+case‑sensitive, and spaces are written as `%20` (for example
+`/switch/Schedule%20Enabled`).
+
+> The older lowercase form (`/cover/glasscalibur`) still works on current
+> firmware but is deprecated: ESPHome removes it in a future release, so use the
+> name form.
 
 ## Position model
 
@@ -29,33 +35,32 @@ e.g. `0.5` is halfway. (In Home Assistant the same value shows as 0–100 %.)
 ## Read state — `GET`
 
 ```bash
-curl http://glasscalibur-XXXXXX.local/cover/glasscalibur
+curl http://glasscalibur-XXXXXX.local/cover/Glasscalibur
 ```
 
 Returns JSON describing the cover, including its `position` and
 `current_operation` (`IDLE` / `OPENING` / `CLOSING`):
 
 ```json
-{ "id": "cover-glasscalibur", "position": 0.5, "current_operation": "IDLE", "state": "OPEN" }
+{ "name_id": "cover/Glasscalibur", "id": "cover-glasscalibur", "value": 0.5, "state": "OPEN", "current_operation": "IDLE", "position": 0.5 }
 ```
 
 ## Control — `POST`
 
-Control actions are **POST** requests (a plain browser address‑bar visit is a
-GET and won't trigger them — use `curl`, Node‑RED, etc.):
+Send control actions as **POST** requests (with `curl`, Node‑RED, etc.):
 
 ```bash
 # Open fully
-curl -X POST http://glasscalibur-XXXXXX.local/cover/glasscalibur/open
+curl -X POST http://glasscalibur-XXXXXX.local/cover/Glasscalibur/open
 
 # Close fully
-curl -X POST http://glasscalibur-XXXXXX.local/cover/glasscalibur/close
+curl -X POST http://glasscalibur-XXXXXX.local/cover/Glasscalibur/close
 
 # Stop
-curl -X POST http://glasscalibur-XXXXXX.local/cover/glasscalibur/stop
+curl -X POST http://glasscalibur-XXXXXX.local/cover/Glasscalibur/stop
 
 # Move to a specific position (0.0–1.0). 0.5 = halfway:
-curl -X POST "http://glasscalibur-XXXXXX.local/cover/glasscalibur/set?position=0.5"
+curl -X POST "http://glasscalibur-XXXXXX.local/cover/Glasscalibur/set?position=0.5"
 ```
 
 ## Other entities
@@ -64,19 +69,19 @@ The same pattern works for the device's other entities, e.g.:
 
 ```bash
 # Press a button (e.g. restart)
-curl -X POST http://glasscalibur-XXXXXX.local/button/restart/press
+curl -X POST http://glasscalibur-XXXXXX.local/button/Restart/press
 
 # Toggle a switch (e.g. the schedule)
-curl -X POST http://glasscalibur-XXXXXX.local/switch/schedule_enabled/turn_on
+curl -X POST http://glasscalibur-XXXXXX.local/switch/Schedule%20Enabled/turn_on
 ```
 
-You can see every entity's exact id by opening the web UI, or by streaming the
-live state events at `GET /events` (Server‑Sent Events).
+Every entity's exact name is shown in the web UI; you can also stream the live
+state events at `GET /events` (Server‑Sent Events).
 
 ## Example — Node‑RED
 
 Use an **http request** node set to `POST` with the URL
-`http://glasscalibur-XXXXXX.local/cover/glasscalibur/set?position=0` to close the
+`http://glasscalibur-XXXXXX.local/cover/Glasscalibur/set?position=0` to close the
 window, wired to whatever trigger you like (a schedule, an air‑quality sensor, a
 weather check, etc.).
 

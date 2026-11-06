@@ -1,5 +1,7 @@
 Welcome to the **Glasscalibur** wiki.
 
+![Glasscalibur: an aluminum housing with white end caps, the ram extended from the front end](https://github.com/Valar-Systems/Glasscalibur/raw/main/docs/images/glasscalibur.jpg)
+
 Glasscalibur is a smart opener for horizontal‑sliding windows, built on an
 **ESP32‑C6** running [ESPHome](https://esphome.io) and a **TMC2209** stepper
 driver. Control it from any web browser (no app, no cloud), pair it natively
@@ -8,14 +10,14 @@ with Home Assistant, or automate it with built‑in schedules.
 Use the links below — or the sidebar on the right — to find what you need.
 
 ### Build & install
-1. [3D Printing](/Valar-Systems/Glasscalibur/wiki/3D-Printing-Guide) — print the plastics
+1. [3D Printing](/Valar-Systems/Glasscalibur/wiki/3D-Printing-Guide) — the parts files and materials
 2. [Assembly](/Valar-Systems/Glasscalibur/wiki/Assembly-Guide) — put the device together
 3. [Window Installation](/Valar-Systems/Glasscalibur/wiki/Installation-Guide) — mount it on your window
 
 ### Set up & control
 4. [Wi‑Fi Setup](/Valar-Systems/Glasscalibur/wiki/WiFi-Setup) — get it on your network
 5. [Web UI](/Valar-Systems/Glasscalibur/wiki/Web-UI-Guide) — the browser control panel
-6. [Motor & Stall Tuning](/Valar-Systems/Glasscalibur/wiki/Motor-Setup) — speed, current, obstruction detection
+6. [Motor & Stall Tuning](/Valar-Systems/Glasscalibur/wiki/Motor-Setup) — calibration, speed, stall detection
 7. [Scheduling](/Valar-Systems/Glasscalibur/wiki/Scheduling-Guide) — fixed times or sunrise/sunset
 8. [Security & Tamper](/Valar-Systems/Glasscalibur/wiki/Security-and-Tamper) — the anti‑tamper alarm
 

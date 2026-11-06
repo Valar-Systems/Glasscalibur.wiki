@@ -15,32 +15,47 @@ The page is organized into collapsible groups:
 
 ## Control
 
+- **Calibration Notice** — *Not calibrated - run Calibrate* until a calibration
+  has succeeded, then *Calibrated*.
 - **Glasscalibur** — the cover control. Use the open/close/stop buttons or drag
   the position slider (0 % = closed, 100 % = open).
 - **State** — live status: `IDLE`, `OPENING`, `CLOSING`, or `TAMPERED`.
 - **Button 1** — shows the state of the on‑device button.
+- **Child Lock** — Button 1 on the unit ignores presses; the web UI, Home
+  Assistant, the API and schedules keep working.
+- **Obstruction** — an event, fired once each time a stall detector stops a move.
+- **Thermal Alert** — an event for the motor temperature: a warning, a lockout,
+  and the lockout clearing (see
+  [Motor & Stall Tuning](/Valar-Systems/Glasscalibur/wiki/Motor-Setup)).
 
 ## Motion Tuning
 
-- **max_speed** — how fast the motor runs (steps/s). Higher is faster but louder.
-- **acceleration** — how quickly it ramps up to speed.
-- **irun** — motor run current (1–31). Higher = more torque (and more heat). Use
-  the lowest value that reliably moves your window.
+- **Speed** — Slow, Medium or Fast (1200, 2600 or 5500 steps/s). Until a
+  calibration has succeeded, every move runs at Fast; after one, moves run at
+  the speed it was calibrated at.
+- **Speed Lock** — why the running speed differs from the setting, or
+  *Not locked*.
+- **Acceleration** — how quickly the motor ramps up to speed (steps/s²).
+- **Motor Current** — the motor run current in mA, up to 600. Auto‑Calibrate
+  sets it to the lowest current that moves your window reliably.
 
-See [Motor & Stall Tuning](/Valar-Systems/Glasscalibur/wiki/Motor-Setup) for how
-to set these.
+See [Motor & Stall Tuning](/Valar-Systems/Glasscalibur/wiki/Motor-Setup).
 
-## StallGuard / Stall Detection
+## Calibration
 
-- **StallGuard Enabled** — turns on the TMC2209 stall response (stop on jam).
-- **SGTHRS** — StallGuard sensitivity threshold.
-- **TCOOLTHRS** — speed threshold above which StallGuard is active.
-- **Vibration Stall Detection** — accelerometer‑based stall backstop.
-- **Vibration Threshold** / **Vibration Stall Samples** — its sensitivity and
-  debounce.
-- **SG_RESULT Sensor** / **TSTEP Sensor** — live readouts for tuning.
+- **Auto‑Calibrate** — starts calibration.
+- **Calibration Status** — the result of the last calibration; it ends in
+  `STALE` after a speed change.
 
-## Security / Tamper
+## Stall Detection
+
+- **Vibration Stall Detection** — the accelerometer stall check. A calibration
+  turns it on. It can't be switched off while StallGuard is off.
+- **Vibration Threshold** — its sensitivity, in g. A calibration sets it.
+- **Vibration Stall Samples** — how many loud samples stop the motor (2–60,
+  default 5).
+
+## Tamper
 
 - **Tamper Detection** — arm/disarm the anti‑tamper alarm.
 - **Tamper Threshold** — how much movement (in g) trips it.
@@ -62,20 +77,40 @@ See [Scheduling](/Valar-Systems/Glasscalibur/wiki/Scheduling-Guide).
 
 ## Diagnostics
 
-- **Firmware Version**, **Update Firmware (GitHub)**, **Restart**
-- **Open / Close Limit Switch** — live end‑stop state
+- **Fault** — `None`, or the active limit‑switch faults.
+- **Open Limit Switch** / **Close Limit Switch** — live end‑stop state.
+- **Firmware Version**, **Board**, **Update Firmware (GitHub)**, **Restart**
 - **Motor Temperature**, **ESP Internal Temperature**
-- **WiFi Signal**, **IP / SSID / MAC Address**, **Uptime**
+- **Thermal Lockout** — on while the motor's thermal lockout holds.
+- **Open stroke** — the learned open travel in mm (unknown until learned).
+- **StallGuard calibrated** — on once a calibration has succeeded.
+- **WiFi Reset** — the state of the Wi‑Fi / Calibrate button.
+- **WiFi Signal**, **IP Address**, **Connected SSID**, **MAC Address**, **Uptime**
 - **Accel X / Y / Z** — live accelerometer readings (useful for tuning)
 - **Lifetime counters:** StallGuard Trips, Vibration Stall Trips, Tamper Trips
   (with reset buttons)
 
+## StallGuard (advanced)
+
+- **StallGuard Enabled** — the TMC2209 stall reaction (on by default). It can't
+  be switched off while Vibration Stall Detection is off.
+- **SGTHRS (stall threshold)** / **TCOOLTHRS** — set by calibration.
+- **SG_RESULT** / **TSTEP** — live readouts.
+- **IRUN value** — the raw motor current register (up to 19); **Motor Current**
+  shows the same setting in mA.
+- **StallGuard Auto‑Tune** (off by default) and **Auto‑Tune Adjustments**.
+- **Speed** — the raw speed in steps/s.
+
 ## Physical buttons
 
-The device also has two buttons:
+The device has two buttons:
 
 | Button | Action |
 | --- | --- |
-| **Button 1** — single click | If alarming → silence & clear. If moving → stop. If idle → **close** the cover. |
+| **Button 1** — one click (≤ 1 s) | Ends a running calibration. Otherwise: if alarming → silence & clear; if moving → stop; if idle → **close** the cover. |
 | **Button 1** — double click | **Open** the cover. |
-| **Wi‑Fi Reset** — hold 3–10 s | Clear saved Wi‑Fi credentials and reboot into setup mode. |
+| **Wi‑Fi / Calibrate** — 7 quick presses | Start **Auto‑Calibrate**. |
+| **Wi‑Fi / Calibrate** — hold 3–10 s | Clear the saved Wi‑Fi and reboot into setup mode. |
+
+With **Child Lock** on, Button 1 ignores presses, except to end a running
+calibration.
