@@ -7,8 +7,20 @@ follow these steps carefully.
 
 Check your window first:
 
-- **Fit:** **21.1–37.6 in (535–956 mm)** between the jamb and sash mount faces
-  with the window closed, using one to three extension tubes.
+- **Windows:** horizontal sliding, single‑hung and double‑hung. On a hung window,
+  mount one unit at the center of the sash.
+- **Fit:** **20.5–36.9 in (519–939 mm)** between the frame and sash surfaces where
+  the mounts go, measured along the direction the window slides, with the window
+  closed. The span sets the parts:
+
+| Span (mm) | Extension tubes | Final rod |
+|---|---|---|
+| 519–628 | 1 | A (150 mm) |
+| 629–658 | 1 | B (180 mm) |
+| 659–769 | 2 | A |
+| 770–799 | 2 | B |
+| 800–909 | 3 | A |
+| 910–939 | 3 | B |
 
 ## In the kit
 

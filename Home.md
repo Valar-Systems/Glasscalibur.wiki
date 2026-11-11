@@ -2,7 +2,8 @@ Welcome to the **Glasscalibur** wiki.
 
 ![Glasscalibur: an aluminum housing with white end caps, the ram extended from the front end](https://github.com/Valar-Systems/Glasscalibur/raw/main/docs/images/glasscalibur.jpg)
 
-Glasscalibur is a smart opener for horizontal‑sliding windows, built on an
+Glasscalibur is a smart opener for horizontal‑sliding windows, and for single‑ and
+double‑hung windows with one unit mounted at the center of the sash. It's built on an
 **ESP32‑C6** running [ESPHome](https://esphome.io) and a **TMC2209** stepper
 driver. Control it from any web browser (no app, no cloud), pair it natively
 with Home Assistant, or automate it with built‑in schedules.
